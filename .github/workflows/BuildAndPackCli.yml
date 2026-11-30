@@ -82,10 +82,16 @@ jobs:
   test:
     name: test
     needs: [test-os, cli-smoke]
+    if: always()
     runs-on: ubuntu-latest
     steps:
-      - name: Gate passed
-        run: echo "All matrix OS tests and CLI smoke tests passed successfully."
+      - name: Check upstream results
+        run: |
+          if [[ "${{ needs.test-os.result }}" != "success" || "${{ needs.cli-smoke.result }}" != "success" ]]; then
+            echo "Upstream job failed or was cancelled: test-os=${{ needs.test-os.result }}, cli-smoke=${{ needs.cli-smoke.result }}"
+            exit 1
+          fi
+          echo "All matrix OS tests and CLI smoke tests passed successfully."
 
   publish:
     needs: test

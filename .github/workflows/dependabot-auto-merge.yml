@@ -24,5 +24,9 @@ jobs:
           steps.metadata.outputs.update-type == 'version-update:semver-patch'
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh pr merge --auto --squash "$PR_URL"
+          GH_TOKEN: ${{ secrets.NIX_PAT || secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh pr merge --auto --squash "$PR_URL"; then
+            echo "Auto-merge with NIX_PAT failed (likely missing pull-requests:write); retrying with GITHUB_TOKEN..."
+            GH_TOKEN="${{ secrets.GITHUB_TOKEN }}" gh pr merge --auto --squash "$PR_URL"
+          fi
