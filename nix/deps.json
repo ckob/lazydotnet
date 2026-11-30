@@ -11,18 +11,18 @@
   },
   {
     "pname": "FluentAssertions",
-    "version": "8.10.0",
-    "hash": "sha256-402BFKkp+vFPQX+UbYYYUy1/94/t2pUZxmt65BZOSWU="
+    "version": "8.11.0",
+    "hash": "sha256-cUB7cK1IYb44VI+74QYgwHIt5Sv2RFyONDyyK5aO5ZM="
   },
   {
     "pname": "MessagePack",
-    "version": "2.5.302",
-    "hash": "sha256-Dx/ofFClAvm+7NhI4k1OjNMIYAksRJcnFtmP0wPrgZ0="
+    "version": "2.5.307",
+    "hash": "sha256-W/MlivSOR1+UDfWlP9xzXUCg5FUw/1RrGyyOoXzSCQk="
   },
   {
     "pname": "MessagePack.Annotations",
-    "version": "2.5.302",
-    "hash": "sha256-4RIgRR1NctocYHAqzVqjEG/Xw/qNev/d4erkUNQHVbI="
+    "version": "2.5.307",
+    "hash": "sha256-OVN3SBUtP/RAyzl5wNolZea6cwSRWtGnrk3KZ48xKNw="
   },
   {
     "pname": "Microsoft.ApplicationInsights",
@@ -56,43 +56,43 @@
   },
   {
     "pname": "Microsoft.Extensions.Configuration",
-    "version": "10.0.11",
-    "hash": "sha256-hhXsutV4pzMdy8CCG12Pqh4jV/emiQsuWUl1WpClZOs="
+    "version": "10.0.15",
+    "hash": "sha256-M2WUAYW8Zesq1CZvBGoeBZKQ9XtFB/oLVEQqzCa0kTY="
   },
   {
     "pname": "Microsoft.Extensions.Configuration.Abstractions",
-    "version": "10.0.11",
-    "hash": "sha256-gx/afsc4v9zRAUPsiySt6BcZVSMc9QJE4vqJMQpiOPk="
+    "version": "10.0.15",
+    "hash": "sha256-641Ah2yscfzSE+Um6rGbxPKuRq5rdVI7N3bns4c6Rq4="
   },
   {
     "pname": "Microsoft.Extensions.Configuration.Binder",
-    "version": "10.0.11",
-    "hash": "sha256-qcSKa+uJdahahMucYIIUO1pg/zrlsHlK1kg/lWHP/qo="
+    "version": "10.0.15",
+    "hash": "sha256-9AAXY881gvlRNGFBiddppVceQekY03k3hzZEgs/hXV4="
   },
   {
     "pname": "Microsoft.Extensions.Configuration.EnvironmentVariables",
-    "version": "10.0.11",
-    "hash": "sha256-3/OjBiZUrSI7Bekj+MCUmeMseCJmwS3wL1kYeEoJtB4="
+    "version": "10.0.15",
+    "hash": "sha256-0mNvwcH0gmuHyT3zqK62V/2xhvzcOn/i99ixC1qQkQ0="
   },
   {
     "pname": "Microsoft.Extensions.Configuration.FileExtensions",
-    "version": "10.0.11",
-    "hash": "sha256-U1Sfq/12RMtjKau0bwR8emdja0JfW+N+lgIi+du4yAo="
+    "version": "10.0.15",
+    "hash": "sha256-yfZTqMRNMRmMdqOg9W/PxKlODhr0NheKqpPU871rXcQ="
   },
   {
     "pname": "Microsoft.Extensions.Configuration.Json",
-    "version": "10.0.11",
-    "hash": "sha256-kd/4oufTKaitTqzHoZg8OQ0PZS9OOWI3tKFJiVW4KrY="
+    "version": "10.0.15",
+    "hash": "sha256-A3PiRbtZqMADXFX/hvC+INVRnbtQHmrQouLWazmpxj8="
   },
   {
     "pname": "Microsoft.Extensions.DependencyInjection",
-    "version": "10.0.11",
-    "hash": "sha256-xuwGge8n7OjS+uS85QiR0LdDORIJ1gm6w3hMXtvuWj8="
+    "version": "10.0.15",
+    "hash": "sha256-2rEiL9H3hUhp7QxzAvhUVsMzNwEVIjq4IksvXSv7Yhg="
   },
   {
     "pname": "Microsoft.Extensions.DependencyInjection.Abstractions",
-    "version": "10.0.11",
-    "hash": "sha256-5PZeQgWmVo8K+7GgKEVAd6xcn+3XVNVzT4cg/DBtjqY="
+    "version": "10.0.15",
+    "hash": "sha256-AZITXEyM9A9ih8ZOSC4NDA5e4ok64WJOefkcA057BuI="
   },
   {
     "pname": "Microsoft.Extensions.DependencyInjection.Abstractions",
@@ -101,18 +101,18 @@
   },
   {
     "pname": "Microsoft.Extensions.FileProviders.Abstractions",
-    "version": "10.0.11",
-    "hash": "sha256-4NmJ1/Fgbn45wcD8iy0wV0aU//mCsrcwmLmzHpwJGqU="
+    "version": "10.0.15",
+    "hash": "sha256-Vpe5Zqt2d1/+ipiIXxs43rTUYBpn3kItN4hatEG5jBo="
   },
   {
     "pname": "Microsoft.Extensions.FileProviders.Physical",
-    "version": "10.0.11",
-    "hash": "sha256-XKXZuA0PDC+bNOKU9PJXs7uazkSaw0GrMShVbk6VdWA="
+    "version": "10.0.15",
+    "hash": "sha256-wJxPEc1nfphFxfNEg4nzH4i0zMqwLHTF9UQ7hezEREE="
   },
   {
     "pname": "Microsoft.Extensions.FileSystemGlobbing",
-    "version": "10.0.11",
-    "hash": "sha256-PhOghJRLqX//zef4FTRk4uKIq0v2Kx04J2FusJgOw0o="
+    "version": "10.0.15",
+    "hash": "sha256-ddnpDCDOyLzB8w5TilQXgzQ5KTcZnjWoMMmFSwdtz+M="
   },
   {
     "pname": "Microsoft.Extensions.Logging.Abstractions",
@@ -121,18 +121,18 @@
   },
   {
     "pname": "Microsoft.Extensions.Options",
-    "version": "10.0.11",
-    "hash": "sha256-djBqHYNsYC427UNbkyBo9x9lAtX2Ls460ixdRrSdMa8="
+    "version": "10.0.15",
+    "hash": "sha256-8Jh+A5CVAEALbpFtrv7Fse/pNKJuxr9fBgqRjVa0+mM="
   },
   {
     "pname": "Microsoft.Extensions.Options.ConfigurationExtensions",
-    "version": "10.0.11",
-    "hash": "sha256-sx6aAZ3i7yZVIzqVcs+W8zT1V/nEua/ZwfnHRJX2Nxo="
+    "version": "10.0.15",
+    "hash": "sha256-EZmK7c5qcqiW8t2zIi8XNFhXKq4ef+4UOoZ7k6q5L/A="
   },
   {
     "pname": "Microsoft.Extensions.Primitives",
-    "version": "10.0.11",
-    "hash": "sha256-4z+bHf8r4cFzX2VwW3HdZ44yBjZpfhYzlgzkdpbS7o0="
+    "version": "10.0.15",
+    "hash": "sha256-W+EzkWgBumLOA93pNnt6iOC+v5n4RLWY/SK09vNg9sU="
   },
   {
     "pname": "Microsoft.NET.StringTools",
@@ -141,38 +141,43 @@
   },
   {
     "pname": "Microsoft.Testing.Extensions.HangDump",
-    "version": "2.3.3",
-    "hash": "sha256-7S3Ex5ZF8zcxCbLFJ+ebgu6/y+jNFl8D1KtZaD4xF6U="
+    "version": "2.5.3",
+    "hash": "sha256-qkW3EZnOiV1mSdgjm6ffsrdkdYI3b2zjQo2VIXb2IaU="
   },
   {
     "pname": "Microsoft.Testing.Extensions.Telemetry",
-    "version": "2.3.3",
-    "hash": "sha256-Doo1IAwnDlbqyg2Q6p82RuYYAQ7VkJnY4Pn9MDZqCOs="
+    "version": "2.5.2",
+    "hash": "sha256-/cUI7fu6B0H5LQwpi0aIEpwgC5ea4dBX3rxfiFZcRYo="
   },
   {
     "pname": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
-    "version": "2.3.3",
-    "hash": "sha256-YAgHS3B0LwRvIHer285QuSrYCO5FcSpAXazL5pNHB4Y="
+    "version": "2.5.2",
+    "hash": "sha256-kVqCrPPTrxfKD/hWrbilNtAaE0pEOkYpRtlWSgiyLp0="
   },
   {
     "pname": "Microsoft.Testing.Platform",
-    "version": "2.3.3",
-    "hash": "sha256-sH0AyrX0ny0JgVkgRLrvPXIKB55pQWAcd5AERYSzF0o="
+    "version": "2.5.2",
+    "hash": "sha256-msLY1P+XpQbuukRrobxbenfogtGCP7RTc6YN/Qt9JGM="
+  },
+  {
+    "pname": "Microsoft.Testing.Platform",
+    "version": "2.5.3",
+    "hash": "sha256-vvPP/WbbB0szNkju8xrbigVr9/IvlaG5JOdkJBMf2kI="
   },
   {
     "pname": "Microsoft.Testing.Platform.MSBuild",
-    "version": "2.3.3",
-    "hash": "sha256-JeU3+8OebODA2k6KSorm2P7piuQZRdS1hhJKAwdfSJA="
+    "version": "2.5.2",
+    "hash": "sha256-BGFoiOfu6OXm4EI1TutB9a001gv7AVaBWWo3Kg+QTmQ="
   },
   {
     "pname": "Microsoft.TestPlatform.ObjectModel",
-    "version": "18.9.0",
-    "hash": "sha256-/RJOUlUCKDgC0qZ9ALc3nTm7nGa6hFktzxm3OQDscIo="
+    "version": "18.12.0",
+    "hash": "sha256-g59ntYgZlrIjzepT2cFoaUomPOPZw1SnxP8Lb6ovK0A="
   },
   {
     "pname": "Microsoft.TestPlatform.TranslationLayer",
-    "version": "18.9.0",
-    "hash": "sha256-nvzlwUQtJT/Buwl0Zu23kxPQtGIC1qpTX1Ot6TJgscY="
+    "version": "18.12.0",
+    "hash": "sha256-js1Ca/dR0lIiZO++tE43NGWDWkfP2Cadho2n6TWJ7jI="
   },
   {
     "pname": "Microsoft.VisualStudio.SolutionPersistence",
@@ -186,8 +191,8 @@
   },
   {
     "pname": "Microsoft.VisualStudio.Threading.Only",
-    "version": "17.14.15",
-    "hash": "sha256-o15PJKoIqyfgP2jqybgkydc8bKVZUpCCcrPR05rO7k4="
+    "version": "18.7.23",
+    "hash": "sha256-xkDoDPbBiZQIemCJ6pYuP7tt6hpS6DujYVuxDR0TE3Y="
   },
   {
     "pname": "Microsoft.VisualStudio.Validation",
@@ -216,8 +221,8 @@
   },
   {
     "pname": "Nerdbank.MessagePack",
-    "version": "1.2.4",
-    "hash": "sha256-6Cb01QAHuSTVstpcx6aVVpcJEn5kIUa3OgUZmAIh70Q="
+    "version": "1.3.88",
+    "hash": "sha256-G/13Bv0bzkkIV7XYcv5/oZFH8C8bbaB6TAR89Z+tLao="
   },
   {
     "pname": "Nerdbank.Streams",
@@ -230,19 +235,24 @@
     "hash": "sha256-hy/BieY4qxBWVVsDqqOPaLy1QobiIapkbrESm6v2PHc="
   },
   {
+    "pname": "Newtonsoft.Json",
+    "version": "13.0.4",
+    "hash": "sha256-8JCB1FdAW681qXP6DFDWvycu1oPyVoxaYgpJ2pUvZSk="
+  },
+  {
     "pname": "NJsonSchema",
-    "version": "11.6.1",
-    "hash": "sha256-sRzsGJ/avvIKouPPWZB+1grnrcWCVwue8JrVn2lRcd4="
+    "version": "11.6.2",
+    "hash": "sha256-NMdIvmlsSWsbkEwTd910hw0ImcfD/ZIPHMKfCiDVKH4="
   },
   {
     "pname": "NJsonSchema.Annotations",
-    "version": "11.6.1",
-    "hash": "sha256-IYHI+WMRbIJ8/bovEvoqmM0rJlK7gUVchPJYi8m/41o="
+    "version": "11.6.2",
+    "hash": "sha256-OITq+FQp0otsjYyoDBgwlQs07UtqSEkSh9mPnkD+zj0="
   },
   {
     "pname": "NSubstitute",
-    "version": "6.0.0",
-    "hash": "sha256-+hPd8gHtV4FNM5hlg0bVMyhUJbSbpz0BpMSR6LfMBMU="
+    "version": "6.2.0",
+    "hash": "sha256-gLN+t1OWtJQN7aYBVJ8VgChcz7viUvcN1pY5LdtSRAA="
   },
   {
     "pname": "NuGet.Versioning",
@@ -251,13 +261,13 @@
   },
   {
     "pname": "PolyType",
-    "version": "1.3.1",
-    "hash": "sha256-J/7MGrY/O0MW429HtRFHPbOD21XLa0c1XSg+wJFky4w="
+    "version": "1.4.1",
+    "hash": "sha256-BmsjcBp1QeYSfj48Nz0T4FigslsHyj76SWXNgxeL9GQ="
   },
   {
     "pname": "SonarAnalyzer.CSharp",
-    "version": "10.33.0.1635",
-    "hash": "sha256-FkRJdBY10sTKgtx+CWuVzDJfxpXK5MNk1TVdXFcHBSc="
+    "version": "10.37.0.15768",
+    "hash": "sha256-dlUGAmRyZr660C09Pqtc4XMjh6ibGjhClGITOHJlNy8="
   },
   {
     "pname": "Spectre.Console",
@@ -281,8 +291,8 @@
   },
   {
     "pname": "StreamJsonRpc",
-    "version": "2.25.29",
-    "hash": "sha256-0Pe+axtiPfY4o1Nx6yl6oPffGP9QVV/JRIVz56XBERs="
+    "version": "2.26.150",
+    "hash": "sha256-7bAAgUoFWpXs6Qym5WZlqmRWJhihM31vDxAutcxQWb8="
   },
   {
     "pname": "System.Configuration.ConfigurationManager",
@@ -321,57 +331,57 @@
   },
   {
     "pname": "ThisAssembly.AssemblyInfo",
-    "version": "2.1.2",
-    "hash": "sha256-UmEA4ZRnHH3agLeJ+NmnuYFn4mALENMogwAIZtd7SsU="
+    "version": "2.1.6",
+    "hash": "sha256-tGgGqJ4TcwZMFJG7mS4izO7mN7H/2C9rg9zeqIckMxo="
   },
   {
     "pname": "ThisAssembly.Constants",
-    "version": "2.1.2",
-    "hash": "sha256-SZ1aQW/Ynt9H/gr1N3NYg4D27BBagHpF7OPqOIas6l0="
+    "version": "2.1.6",
+    "hash": "sha256-+nvEX0Ms8Vv9XUptqB0+SNIK6vWPCO1kVNu24espASk="
   },
   {
     "pname": "xunit.analyzers",
-    "version": "2.0.0",
-    "hash": "sha256-nQQNKEqXKsUNxrFJy9f3aTPzCwPpIUkDsdzX0RezCK8="
+    "version": "2.3.0",
+    "hash": "sha256-mmHvwQ5LLpkwbKNLYXM699sNXq91DrbXkCBkU5p7+fc="
   },
   {
     "pname": "xunit.v3",
-    "version": "4.0.0",
-    "hash": "sha256-zK6hRa/FEtiYqMXwrL5hmyujWn03Fpd95DCflgsQwJU="
+    "version": "4.0.3",
+    "hash": "sha256-zFTy+gH2TfLH4lzIJugdsI+eHZ684vQf0ircsR05644="
   },
   {
     "pname": "xunit.v3.assert",
-    "version": "4.0.0",
-    "hash": "sha256-WOBBoTK6gJKqeHeWFv6VOuLl7JEC4rSAv2d2qSl9UdE="
+    "version": "4.0.3",
+    "hash": "sha256-Rsv+3W+JcMzNSeEXMPBFuPIBeHL883DEYyJOQfO6uqk="
   },
   {
     "pname": "xunit.v3.common",
-    "version": "4.0.0",
-    "hash": "sha256-Flp2nc6RTPiUdEx2xkHYTsEmh9NmooI78RAh1MRx8ls="
+    "version": "4.0.3",
+    "hash": "sha256-IfCYIarT9Q6fmSMfYbZ6W1aJvESKmqvgah3Nbp1Z6R0="
   },
   {
     "pname": "xunit.v3.core.mtp-v2",
-    "version": "4.0.0",
-    "hash": "sha256-aj8zl/awEE4vtV4Pi9l9QJIQUl6zxz1Jfv1xaincxLI="
+    "version": "4.0.3",
+    "hash": "sha256-/Vwn5RgG/xZoh5SLFdnlLyK7LqFJDORG4EobONKricM="
   },
   {
     "pname": "xunit.v3.extensibility.core",
-    "version": "4.0.0",
-    "hash": "sha256-bkiaI3cgFp+Rulmw2AFJWijNyVY5mZWvpp96rqCZLBE="
+    "version": "4.0.3",
+    "hash": "sha256-MzsjsKLq1TFLoD6I4H/XNl90WucvryL+yy0v1XScR6o="
   },
   {
     "pname": "xunit.v3.mtp-v2",
-    "version": "4.0.0",
-    "hash": "sha256-sTGom1kUHOXdGtiac24OLpWaRNWVHVluVI0MejGCVQc="
+    "version": "4.0.3",
+    "hash": "sha256-lapLNVcHHAdrsDBHSqEg41s0WNqC+KAl6RsEXAytybc="
   },
   {
     "pname": "xunit.v3.runner.common",
-    "version": "4.0.0",
-    "hash": "sha256-MowqSUNkZL9UxA1eVEki9yJSubyNvNMi3+rV5SQgu5Q="
+    "version": "4.0.3",
+    "hash": "sha256-4Z8vhLOiLZFdIM8p9ps+K5HTkMDcgukHHT8nihYKYVo="
   },
   {
     "pname": "xunit.v3.runner.inproc.console",
-    "version": "4.0.0",
-    "hash": "sha256-FEazmxxvQ2Ypk9caU9UVl7b/WEn0+TaeQqD1gI9xiaU="
+    "version": "4.0.3",
+    "hash": "sha256-f+RXe5TFoESquTxhuERByzB2kGpwdpCW8ph8n/6Ul5k="
   }
 ]
