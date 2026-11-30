@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: "nuget"
+    directories:
+      - "/src"
+      - "/tests/lazydotnet.UnitTests"
+      - "/tests/lazydotnet.IntegrationTests"
+      - "/tests/lazydotnet.UiTests"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    groups:
+      compatible-updates:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
