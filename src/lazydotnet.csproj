@@ -51,7 +51,7 @@
       fail restore when warnings are treated as errors.
     -->
     <PackageReference Include="StreamJsonRpc" Version="2.26.150" />
-    <PackageReference Include="MinVer" Version="7.0.0" PrivateAssets="all" />
+    <PackageReference Include="MinVer" Version="8.0.0" PrivateAssets="all" />
     <PackageReference Include="ThisAssembly.AssemblyInfo" Version="2.1.6" PrivateAssets="all" />
   </ItemGroup>
 
